@@ -1,0 +1,31 @@
+{
+ "format": 1,
+ "app": "Kernel",
+ "updated": "2026-12-12",
+ "packs": [
+  {
+   "id": "pack-001",
+   "file": "packs/pack-001.json",
+   "count": 60,
+   "bytes": 16046
+  },
+  {
+   "id": "pack-002",
+   "file": "packs/pack-002.json",
+   "count": 60,
+   "bytes": 15946
+  },
+  {
+   "id": "pack-003",
+   "file": "packs/pack-003.json",
+   "count": 60,
+   "bytes": 16098
+  },
+  {
+   "id": "pack-004",
+   "file": "packs/pack-004.json",
+   "count": 60,
+   "bytes": 16054
+  }
+ ]
+}
